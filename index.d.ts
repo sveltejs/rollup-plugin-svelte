@@ -40,4 +40,6 @@ interface Options {
   onwarn(warning: RollupWarning, handler: WarningHandler): void;
 }
 
-export default function svelte(options?: Partial<Options>): Plugin;
+declare function svelte(options?: Partial<Options>): Plugin;
+declare namespace svelte {}
+export = svelte;
