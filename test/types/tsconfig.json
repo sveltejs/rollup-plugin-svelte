@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"module": "nodenext",
+		"esModuleInterop": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"noEmit": true
+	},
+	"files": ["esm.mts", "cjs.cts"]
+}
